@@ -213,3 +213,13 @@ Enter PIN (max 3 attempts)
 <div align="center">
   <sub>Built as a learning project · Core Java · No external dependencies</sub>
 </div>
+<img width="1868" height="1022" alt="Screenshot 2026-05-12 124538" src="https://github.com/user-attachments/assets/e7b4d46b-c31f-46c6-b81b-1bb9bfba1577" />
+<img width="1722" height="1021" alt="Screenshot 2026-05-12 124559" src="https://github.com/user-attachments/assets/b86c292b-bbd8-4a5b-ba99-d4509d6ce36d" />
+<img width="1716" height="1028" alt="Screenshot 2026-05-12 124613" src="https://github.com/user-attachments/assets/96cd4528-62b9-4ab4-852d-62f9de2fc114" />
+<img width="1918" height="1007" alt="Screenshot 2026-05-12 122839" src="https://github.com/user-attachments/assets/71dfb09a-8b98-4c43-a811-097d3c4d0009" />
+<img width="1672" height="997" alt="Screenshot 2026-05-12 124638" src="https://github.com/user-attachments/assets/3dc9b446-9890-42d4-bad5-2f213b86c4a7" />
+<img width="1738" height="1028" alt="Screenshot 2026-05-12 124651" src="https://github.com/user-attachments/assets/a440a4cd-941d-4680-8ae9-adeb479e9ef8" />
+
+
+
+

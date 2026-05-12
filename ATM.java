@@ -19,9 +19,7 @@ public class ATM {
         this.transactionHistory = new ArrayList<>();
     }
 
-    // ─────────────────────────────────────────
-    //  START
-    // ─────────────────────────────────────────
+    
     public void start() {
         printWelcomeBanner();
 
@@ -39,9 +37,7 @@ public class ATM {
         scanner.close();
     }
 
-    // ─────────────────────────────────────────
-    //  LOGIN
-    // ─────────────────────────────────────────
+    
     private boolean login() {
         System.out.print("\n  Enter Account Number: ");
         String accNo = scanner.nextLine().trim();
@@ -72,9 +68,7 @@ public class ATM {
         return false;
     }
 
-    // ─────────────────────────────────────────
-    //  MAIN MENU
-    // ─────────────────────────────────────────
+    
     private void showMenu() {
         while (true) {
             printMenu();
@@ -96,9 +90,7 @@ public class ATM {
         }
     }
 
-    // ─────────────────────────────────────────
-    //  OPERATIONS
-    // ─────────────────────────────────────────
+    
     private void checkBalance() {
         double bal = currentAccount.getBalance();
         System.out.println("\n  ┌─────────────────────────────────┐");
@@ -148,9 +140,7 @@ public class ATM {
         System.out.println("  ────────────────────────────────────────────────────");
     }
 
-    // ─────────────────────────────────────────
-    //  HELPERS
-    // ─────────────────────────────────────────
+    
     private double readAmount() {
         try {
             double val = Double.parseDouble(scanner.nextLine().trim());

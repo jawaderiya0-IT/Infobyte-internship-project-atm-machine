@@ -114,9 +114,9 @@ java -cp out atm.Main
 
 | Account No | PIN  | Holder Name  | Balance      |
 |:----------:|:----:|:------------:|:------------:|
-| `1001`     | `1234` | Ravi Sharma  | Rs 50,000  |
-| `1002`     | `5678` | Priya Mehta  | Rs 25,000  |
-| `1003`     | `9999` | Amit Kumar   | Rs 1,00,000 |
+| `1234`     | `2004` | Riya jawade | Rs 25000    |
+| `5678`     | `1991` | Rajesh jawade| Rs 100000  |
+| `9999`     | `1994` | Manjusha jawade | Rs 50000|
 
 ---
 
@@ -129,13 +129,13 @@ java -cp out atm.Main
   ╚══════════════════════════════════════╝
 
   Demo Accounts:
-  Acc: 1001  PIN: 1234  (Ravi Sharma)
-  Acc: 1002  PIN: 5678  (Priya Mehta)
-  Acc: 1003  PIN: 9999  (Amit Kumar)
+  Acc: 1234 PIN: 2004  (Riya jawade)
+  Acc: 5678  PIN: 1991  (Rajesh jawade)
+  Acc: 9999  PIN: 1994  (Manjusha jawade)
 
-  Enter Account Number: 1001
-  Enter PIN: 1234
-  ✓ Welcome, Ravi Sharma!
+  Enter Account Number: 1234
+  Enter PIN: 2004
+  ✓ Welcome, Riya jawade!
 
   ┌──────────────────────────┐
   │        ATM MENU          │
@@ -153,7 +153,7 @@ java -cp out atm.Main
 
   Choose option: 4
   ── Mini Statement ──────────────────────────────────
-  Account: 1001  |  Holder: Ravi Sharma
+  Account: 1234  |  Holder:  Riya jawade
   ────────────────────────────────────────────────────
   [05-05-2026 10:23:11]  WITHDRAW    Amount: Rs 5000.00  |  Balance: Rs 45000.00
   ────────────────────────────────────────────────────
